@@ -388,7 +388,7 @@ ps-phoenix/
 ## Prérequis
 
 - Node.js et npm
-- Java 21 ou plus récent (JDK)
+- Java 17 ou plus récent (JDK)
 - PostgreSQL 14 ou plus récent (scripts testés avec la version 16)
 - Git
 
